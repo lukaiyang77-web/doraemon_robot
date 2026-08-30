@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doraemon-robot"
+version = "0.0.0"
+description = "Long-term companion robot research project infrastructure."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Doraemon Robot Contributors" }
+]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.compileall]
+quiet = 1

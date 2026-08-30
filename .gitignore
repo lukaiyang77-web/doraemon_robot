@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+build/
+dist/
+*.egg-info/
+.eggs/
+.tox/
+.nox/
+.venv/
+venv/
+env/
+ENV/
+
+# Local environment
+.env
+.env.*
+!.env.example
+*.local
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS / Linux editor noise
+.DS_Store
+*~
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# JetBrains
+.idea/
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+
+# Robotics and simulation generated outputs
+simulation/output/
+simulation/outputs/
+simulation/cache/
+simulation/logs/
+simulation/runs/
+simulation/wandb/
+ros2/build/
+ros2/install/
+ros2/log/
+hardware/logs/
+infra/cache/
+
+# Isaac generated files and caches
+isaac-sim/
+isaac_lab/_isaac_sim/
+kit/cache/
+kit/logs/
+ov/pkg/
+*.usd.lock
+*.usdc.tmp
+
+# Keep source robot assets trackable
+!robot_description/**/*.urdf
+!robot_description/**/*.xacro
+!robot_description/**/*.usd
+!robot_description/**/*.usda
+!robot_description/**/*.usdc
+!robot_description/**/*.yaml
+!robot_description/**/*.yml
+!simulation/**/*.usd
+!simulation/**/*.usda
+!simulation/**/*.usdc
+!simulation/**/*.yaml
+!simulation/**/*.yml
+!docs/**
